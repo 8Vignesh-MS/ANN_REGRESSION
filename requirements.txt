@@ -1,6 +1,5 @@
-streamlit
-numpy
-pandas
-scikit-learn
-tensorflow
-pickle
+streamlit>=1.32
+numpy>=2.1.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+tensorflow==2.20.0
